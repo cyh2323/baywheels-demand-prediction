@@ -1,0 +1,5 @@
+data/raw/
+data/processed/*.parquet
+data/processed/*.pt
+__pycache__/
+.venv/

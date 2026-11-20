@@ -1,0 +1,16 @@
+Target,Model,MAE,RMSE,R2
+outflow,Seasonal Naive (168h),0.895997,1.868071,0.446551
+inflow,Seasonal Naive (168h),0.865203,1.856774,0.480345
+net_flow,Seasonal Naive (168h),1.135920,2.199308,-0.223944
+outflow,Linear Regression,0.785744,1.485197,0.650168
+inflow,Linear Regression,0.775827,1.489511,0.665586
+net_flow,Linear Regression,0.923379,1.757071,0.218789
+outflow,XGBoost + Station2Vec,0.715509,1.348024,0.711805
+inflow,XGBoost + Station2Vec,0.713276,1.357188,0.722363
+net_flow,XGBoost + Station2Vec,0.835211,1.616270,0.338975
+outflow,LSTM + Station2Vec,0.703070,1.340279,0.715107
+inflow,LSTM + Station2Vec,0.723378,1.369959,0.717114
+net_flow,LSTM + Station2Vec,0.857463,1.613672,0.341099
+outflow,Ensemble (XGB + LSTM),0.699041,1.316312,0.725205
+inflow,Ensemble (XGB + LSTM),0.708544,1.337547,0.730341
+net_flow,Ensemble (XGB + LSTM),0.829899,1.588157,0.361771

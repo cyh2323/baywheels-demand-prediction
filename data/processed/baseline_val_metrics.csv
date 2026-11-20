@@ -1,0 +1,7 @@
+Model,Target,MAE,RMSE,R2
+Seasonal_Naive_168h,outflow,0.861304,1.820026,0.428736
+Seasonal_Naive_168h,inflow,0.828064,1.794466,0.479822
+Seasonal_Naive_168h,net_flow,1.088929,2.110096,-0.157644
+Linear_Regression,outflow,0.782536,1.466316,0.629202
+Linear_Regression,inflow,0.762569,1.475215,0.648446
+Linear_Regression,net_flow,0.885635,1.721432,0.229539
