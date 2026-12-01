@@ -263,9 +263,7 @@ def main() -> None:
                 break
 
     assert best_preds is not None
-    best_preds[:, 0] = np.clip(best_preds[:, 0], 0.0, None)
-    best_preds[:, 1] = np.clip(best_preds[:, 1], 0.0, None)
-
+    
     scaled_y_val_true = y_val_true.copy()
     for idx, target in enumerate(TARGET_COLUMNS):
         continuous_index = CONTINUOUS_FEATURE_COLUMNS.index(target)
