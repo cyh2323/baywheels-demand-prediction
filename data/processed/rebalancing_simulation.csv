@@ -1,4 +1,4 @@
 Model,Precision@20
-XGBoost,0.850000
+XGBoost,0.900000
 LSTM,0.850000
 Ensemble,0.850000
